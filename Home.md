@@ -1,0 +1,1 @@
+Welcome to the Backup-bash wiki! I am an amateur coder starting out with some bash scripting. This project is my first attempt at bash and serves as a template for scripting my backups. Any and all feedback is welcome as this is a learning experience.
